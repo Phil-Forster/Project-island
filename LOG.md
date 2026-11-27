@@ -5,6 +5,23 @@
 
 # 1.3.6 — 04/09/2026
 
+## Repository changes through 2026-09-17
+
+### 2026-09-17
+
+- Fix registry path source assertion (`594cf9a`).
+- Separate parked splash changes from merged refactor (`e751408`).
+- Cover legacy-aware installer update detection (`bd53e92`).
+- Make installer update detection legacy-aware (`4f63dc1`).
+- Protect persisted install location (`93eaa86`).
+- Persist install location for update detection (`ebb0c4c`).
+- Guard update detection and splash loading (`803339e`).
+- Cover update detection and packaged splash loading (`ad4f550`).
+- Load splash artwork before first visible paint (`379fb59`).
+- Show update state for existing installs (`315476e`).
+- Restore installed version detection (`d2c34c7`).
+- Guard signature reporting in deployment preflight (`fb30287`).
+
 ## Shared interface polish
 
 - Rebuilt the universal footer metadata row with cleaner spacing, lighter typography and better-balanced column widths.
